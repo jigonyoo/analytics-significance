@@ -1,0 +1,13 @@
+A/B Significance & Confidence Bands -- run summary
+=======================================================
+Seed (deterministic synthetic data): 20260718
+Alpha: 0.05, target power for MDE: 0.8
+Total comparisons in family: 32
+
+Confidence band demo (rolling window over the daily metric series):
+  window=14 -> average half-width 0.8277
+  window=5  -> average half-width 1.6671
+  narrower window (fewer points, lower effective n) produces a WIDER band: 1.6671 > 0.8277 = True
+
+See significance_report.md for the full per-comparison breakdown and
+results.csv for the machine-readable version.

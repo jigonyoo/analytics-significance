@@ -1,0 +1,4 @@
+# No third-party dependencies. Everything in this project is implemented
+# against the Python 3 standard library only (math, random, csv, os, etc.)
+# so it runs with zero installs and zero network access. This file exists
+# so tooling that expects a requirements.txt finds one.
