@@ -1,8 +1,16 @@
 # A/B Significance & Confidence Bands
 
-A freelance data-analytics portfolio sample: honest significance testing for
-A/B experiments and metric trends, implemented from scratch in pure Python 3
-standard library (no scipy, no numpy, no pandas, no network calls).
+Runs significance testing for A/B experiments and metric trends honestly: a
+two-proportion z-test or Welch's t-test per comparison, Bonferroni and
+Benjamini-Hochberg corrections for multiple comparisons, Wald/Wilson and
+t-intervals, minimum detectable effect and required sample size, and a
+rolling confidence band for a metric time series. Every report row carries a
+corrected p-value next to the raw one and every non-significant row carries
+the minimum detectable effect next to the verdict, so "not significant" is
+never quietly translated into "no effect." It is implemented from scratch in
+the pure Python 3 standard library -- no scipy, no numpy, no pandas, no
+network calls -- with the approximation error of each distribution
+primitive documented under Limitations.
 
 This is sample #3 in a "Data Analytics" series (#1: an analytics ETL
 pipeline, #2: scheduled reporting). This one demonstrates the statistics
