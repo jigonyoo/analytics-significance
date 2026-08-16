@@ -12,13 +12,6 @@ the pure Python 3 standard library -- no scipy, no numpy, no pandas, no
 network calls -- with the approximation error of each distribution
 primitive documented under Limitations.
 
-This is sample #3 in a "Data Analytics" series (#1: an analytics ETL
-pipeline, #2: scheduled reporting). This one demonstrates the statistics
-dimension: not just "compute a p-value" but computing it *honestly* --
-correcting for multiple comparisons, reporting confidence intervals and
-minimum detectable effects alongside every verdict, and explicitly refusing
-to translate "not significant" into "no effect."
-
 ## Why this exists
 
 The single most common way A/B testing goes wrong in practice is not a
@@ -134,6 +127,14 @@ always safe.
 - **English-language / decimal-point formatting only** in the generated
   report and CSV (no locale handling).
 
-## License
+## About this sample
 
+This is sample #3 in a "Data Analytics" series (#1: an analytics ETL
+pipeline, #2: scheduled reporting). This one demonstrates the statistics
+dimension: not just "compute a p-value" but computing it *honestly* --
+correcting for multiple comparisons, reporting confidence intervals and
+minimum detectable effects alongside every verdict, and explicitly refusing
+to translate "not significant" into "no effect."
+
+## License
 MIT -- see `LICENSE`.
